@@ -1,0 +1,19 @@
+[build-system]
+requires=["setuptools>=68"]
+build-backend="setuptools.build_meta"
+[project]
+name="aurora-apk-studio"
+version="1.0.0"
+description="Termux-first APK inspection and authorized modification toolkit"
+readme="README.md"
+requires-python=">=3.9"
+license={text="MIT"}
+authors=[{name="Hecker204"}]
+keywords=["android","apk","termux","apktool","inspection"]
+classifiers=["License :: OSI Approved :: MIT License","Operating System :: Android","Programming Language :: Python :: 3","Topic :: Software Development :: Build Tools"]
+[project.urls]
+Homepage="https://github.com/Hecker204/AURORA-APK-Studio"
+[project.scripts]
+aurora="aurora.cli:main"
+[tool.setuptools]
+packages=["aurora"]
